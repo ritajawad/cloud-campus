@@ -23,5 +23,3 @@ University students often struggle to find available study rooms, especially dur
 - Reduces scheduling conflicts and waiting times.
 - Helps students plan study sessions more efficiently.
 - Improves the management and utilization of university study spaces.
-Improves the management of campus study spaces.
-Saves time for both students and university staff.
