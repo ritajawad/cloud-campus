@@ -1,20 +1,33 @@
 # Team Contributions
 
-## Person 1
-- Created the GitHub repository.
-- Added the initial project overview.
-- Wrote the problem statement and identified the target users.
-- Created the initial issues and feature branch.
-- Submitted the first pull request.
+## Student 1
 
-## Person 2
-- Reviewed and approved Person 1's pull request.
-- Added the proposed solution and expected benefits to the README.
+Name: [Your full name]
+GitHub Username: ritajawad
+
+- Created the GitHub repository and invited the teammate.
+- Created and assigned three GitHub Issues.
+- Wrote the project overview, problem statement and target users.
+- Created a feature branch and committed changes.
+- Submitted the first Pull Request.
+- Reviewed the teammate's Pull Request and refined the documentation.
+
+## Student 2
+
+Name: [Her full name]
+GitHub Username: rokiamohamedspec
+
+- Reviewed, approved and merged Student 1's Pull Request.
+- Added the proposed solution and expected benefits.
 - Created the team contributions documentation.
-- Worked on the project reflection.
-- Created a separate feature branch and contributed changes through a pull request.
+- Drafted the project reflection.
+- Created a separate feature branch, made commits and submitted a Pull Request.
 
 ## Project Reflection
-Working on this project helped us understand how GitHub supports teamwork and collaboration.
-We practiced using branches, commits, pull requests, code reviews, and issues.
-We also learned how to divide tasks and contribute to a shared project.
+
+- We learned how GitHub supports teamwork and collaboration.
+- We practiced creating repositories, branches, Issues and commits.
+- We learned how to review and merge Pull Requests.
+- The easiest step was creating Issues and dividing tasks.
+- The most challenging step was understanding branches and merging changes.
+- Overall, the project improved our understanding of collaborative version control.
