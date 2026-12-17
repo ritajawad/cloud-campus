@@ -13,12 +13,15 @@ University students often struggle to find available study rooms, especially dur
 
 ### Proposed Solution
 
-The proposed solution is a cloud-based study room booking system that allows university students to view available study rooms and book them in advance. Students can choose suitable rooms for individual or group study sessions, check room availability, and avoid scheduling conflicts. University staff and library administrators can manage room availability and organize bookings more efficiently.
+- Provide a cloud-based platform to check study room availability in real time.
+- Allow students to reserve rooms online for individual or group study sessions.
+- Enable students to modify or cancel existing reservations.
+- Allow university staff and library administrators to manage room availability and bookings.
 
 ### Expected Benefits
 
-Reduces waiting time and scheduling conflicts.
-Makes room availability easier to access.
-Helps students plan individual and group study sessions.
+- Reduces scheduling conflicts and waiting times.
+- Helps students plan study sessions more efficiently.
+- Improves the management and utilization of university study spaces.
 Improves the management of campus study spaces.
 Saves time for both students and university staff.
