@@ -2,7 +2,7 @@
 
 ## Student 1
 
-Name: [Your full name]
+Name: Ritaj Awad
 GitHub Username: ritajawad
 
 - Created the GitHub repository and invited the teammate.
@@ -14,7 +14,7 @@ GitHub Username: ritajawad
 
 ## Student 2
 
-Name: [Her full name]
+Name: Rokia Mohamed
 GitHub Username: rokiamohamedspec
 
 - Reviewed, approved and merged Student 1's Pull Request.
